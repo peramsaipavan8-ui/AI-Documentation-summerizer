@@ -1,0 +1,18 @@
+{
+  "document": "sample_report.txt",
+  "mode": "offline (no API key found \u2014 set OPENAI_API_KEY for AI mode)",
+  "sections": [
+    "Objective",
+    "Methods",
+    "Results",
+    "Adverse Events",
+    "Conclusion"
+  ],
+  "summary": [
+    "To evaluate the skin tolerability and moisturizing efficacy of Cream X in healthy adult volunteers over four weeks of daily use.",
+    "Twenty-eight of the thirty volunteers completed the study.",
+    "Skin hydration improved by 32 percent on average by day 28 compared to baseline, and the improvement was statistically significant.",
+    "No serious adverse events were observed during the study.",
+    "Two volunteers reported mild and transient redness on the first day of use, which resolved within 24 hours without treatment."
+  ]
+}

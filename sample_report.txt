@@ -1,0 +1,18 @@
+SAMPLE DATA — fictional study report written for practice only. Not a real trial.
+
+Clinical Study Report: Skin Tolerability and Efficacy of Moisturizing Cream X
+
+Objective:
+To evaluate the skin tolerability and moisturizing efficacy of Cream X in healthy adult volunteers over four weeks of daily use.
+
+Methods:
+Thirty healthy volunteers aged 22 to 55 years applied Cream X twice daily to the face and forearms for 28 days. Skin hydration was measured with a corneometer at baseline, day 14, and day 28. Volunteers recorded any skin reactions in a daily diary, and a dermatologist examined each volunteer at every visit.
+
+Results:
+Twenty-eight of the thirty volunteers completed the study. Two volunteers withdrew for personal reasons unrelated to the product. Skin hydration improved by 32 percent on average by day 28 compared to baseline, and the improvement was statistically significant. Twenty-five volunteers reported that their skin felt softer and less dry after two weeks of use. No serious adverse events were observed during the study.
+
+Adverse Events:
+Two volunteers reported mild and transient redness on the first day of use, which resolved within 24 hours without treatment. No volunteer discontinued the product because of a skin reaction. The dermatologist judged both events as unlikely to be related to the product.
+
+Conclusion:
+Cream X was well tolerated and significantly improved skin hydration over four weeks of use. The product is suitable for daily use on healthy skin, and no safety concerns were identified in this study.
